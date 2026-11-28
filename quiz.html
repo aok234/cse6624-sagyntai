@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Film quiz | Design by Art</title>
+  <script src="final.js" defer></script>
+  <script src="quiz.js" defer></script>
+  <link rel="stylesheet" href="final.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <img class="corner-img" src="spidey_new_bg.png" alt="">
+
+  <header class="header">
+    <p class="brand">Design by Art</p>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="final.html" class="nav-link">Home</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="side-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="side-menu" id="side-menu" aria-label="More pages">
+    <button type="button" class="close-btn" id="close-menu" aria-label="Close menu">&times;</button>
+    <a href="messages.html" class="">Messages</a>
+    <a href="quiz.html" class="active">Quiz</a>
+  </aside>
+
+  <div class="layout single">
+    <main id="main" class="hero-container no-shift">
+      <h1 class="logo">Film club quiz</h1>
+      <p class="subtitle">Five questions. How well do you know movie night?</p>
+
+      <section class="block" id="quiz-area">
+        <p id="progress-text">Question 1 of 5</p>
+        <div class="bar" aria-hidden="true"><div id="bar-fill" class="bar-fill"></div></div>
+        <p id="score">Score: 0</p>
+
+        <h2 id="question"></h2>
+        <div id="options" class="quiz-options"></div>
+
+        <p id="feedback" role="status" aria-live="polite"></p>
+        <button type="button" id="next-btn" hidden>Next question</button>
+      </section>
+
+      <section class="block" id="result-area" hidden>
+        <h2 id="result-title"></h2>
+        <p id="result-text"></p>
+        <button type="button" id="restart-btn">Play again</button>
+      </section>
+    </main>
+  </div>
+
+
+  <footer class="site-footer">
+    <div class="filmstrip" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Design by Art</p>
+        <p class="footer-note">Film club movie nights</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="final.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="messages.html">Messages</a>
+        <a href="quiz.html">Quiz</a>
+      </nav>
+      <p class="footer-stub">Student project for CSE6624(final)</p>
+    </div>
+  </footer>
+
+  <p class="watermark">CSE6624 | Sagyntai Aziza | 090123 | 22</p>
+</body>
+</html>

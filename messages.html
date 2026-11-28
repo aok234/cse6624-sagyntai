@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages | Design by Art</title>
+  <script src="final.js" defer></script>
+  <link rel="stylesheet" href="final.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <img class="corner-img" src="spidey_new_bg.png" alt="">
+
+  <header class="header">
+    <p class="brand">Design by Art</p>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="final.html" class="nav-link">Home</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="side-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="side-menu" id="side-menu" aria-label="More pages">
+    <button type="button" class="close-btn" id="close-menu" aria-label="Close menu">&times;</button>
+    <a href="messages.html" class="active">Messages</a>
+    <a href="quiz.html" class="">Quiz</a>
+  </aside>
+
+  <div class="layout single">
+    <main id="main" class="hero-container no-shift">
+      <h1 class="logo">Messages</h1>
+      <p class="subtitle">Saved in this browser only.</p>
+
+      <section class="block">
+        <h2>Sent messages <span id="message-count"></span></h2>
+        <ul id="message-list" class="messages"></ul>
+        <button type="button" id="clear-messages">Clear all</button>
+      </section>
+    </main>
+  </div>
+
+
+  <footer class="site-footer">
+    <div class="filmstrip" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Design by Art</p>
+        <p class="footer-note">Film club movie nights</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="final.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="messages.html">Messages</a>
+        <a href="quiz.html">Quiz</a>
+      </nav>
+      <p class="footer-stub">Student project for CSE6624(final)</p>
+    </div>
+  </footer>
+
+  <p class="watermark">CSE6624 | Sagyntai Aziza | 090123 | 22</p>
+</body>
+</html>

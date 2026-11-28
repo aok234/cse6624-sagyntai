@@ -1,0 +1,49 @@
+/* Loaded AFTER final.css. Desktop keeps your original offsets;
+   phones switch to a normal single-column flow. */
+
+/* Desktop: the offsets that used to be inline style="top: ..." */
+@media (min-width: 701px) {
+  /* !important so these win over final.css, exactly like the old inline styles did */
+  .hero-shift { top: -256px !important; }
+  .photo-1    { top: -340px !important; }
+  .photo-2    { top: -670px !important; }
+}
+
+/* Phone */
+@media (max-width: 700px) {
+  .header { flex-wrap: wrap; gap: 0.5rem; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* cancel any positioning from final.css */
+  .hero-container,
+  .corner-photo-wrap,
+  .corner-photo {
+    position: static;
+    top: auto; left: auto; right: auto; bottom: auto;
+    transform: none;
+    width: auto;
+    max-width: 100%;
+  }
+
+  .corner-img {
+  max-width: 60px;
+  height: auto;
+  }
+
+  .corner-photo-wrap { display: grid; gap: 0.75rem; justify-items:start ; }
+  .corner-photo { width: min(100%, 320px); height: auto; }
+  .corner-caption { max-width: 100%; overflow: hidden; }
+
+  .tickets li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    overflow-wrap: anywhere;
+  }
+}

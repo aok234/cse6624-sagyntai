@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/sagyntayaziza/university/final-web/output/dce'
+relocations:     []
+...
