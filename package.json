@@ -1,0 +1,22 @@
+{
+  "name": "final-web",
+  "version": "1.0.0",
+  "description": "A small, static movie-night website for the Satbayev University club. It includes a movie schedule, movie selections, contact form, saved messages page, and a film quiz page. Name: Sagyntai Aziza Student ID: 090123 Course: CSE6624 Seed / niche number: 22   Niche: a university film club that runs movie nights, with a schedule, a contact form and a film quiz. Watermark: CSE6624 | Sagyntai Aziza | 090123 | 22 is on every page (bottom right).",
+  "main": "final.js",
+  "scripts": {
+  "dev": "vite --open /final.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aok234/cse6624-sagyntai.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aok234/cse6624-sagyntai/issues"
+  },
+  "homepage": "https://github.com/aok234/cse6624-sagyntai#readme",
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
